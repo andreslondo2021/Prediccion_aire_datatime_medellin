@@ -1,1 +1,38 @@
 Modelo%20PM2.5%20·%20Valle%20de%20Aburrá.html
+
+
+Explicación
+1. Pronóstico
+
+Muestra, día a día, lo observado (línea oscura) frente a lo predicho por el modelo (línea azul). La línea roja punteada marca los 25 µg/m³.
+Por defecto ves el promedio de las 16 estaciones de noviembre a julio. Una línea vertical marca dónde empieza la prueba oficial (1 de mayo).
+Si eliges una estación en el selector, ves solo la prueba oficial (mayo–julio) de esa estación, con su MAE, RMSE y sesgo.
+Abajo hay una tabla que compara cinco modelos en el backtest completo y en la prueba, más una fila con el modelo sin reentrenar. Si el modelo combinado no baja el error frente a "mañana = hoy", no está aportando nada.
+
+2. Mes a mes
+
+Cada fila es un mes de reentrenamiento: porcentaje de días sobre 25, MAE, RMSE y sesgo.
+La barra del sesgo es roja cuando el modelo subestima (enero y marzo) y azul cuando sobrestima (abril, mayo y junio). Sirve para ver que el error depende de la temporada, no solo del modelo.
+
+3. Días > 25
+
+Tiene tres botones: nov–jul, feb–abr (temporada crítica) y prueba oficial.
+El deslizador cambia el umbral de probabilidad a partir del cual el modelo "avisa" un día alto. Al moverlo cambian la precisión (de las alarmas, cuántas eran ciertas), la cobertura (de los días altos, cuántos detectó), los aciertos, las falsas alarmas y los días altos que se le escapan.
+La curva muestra el compromiso entre detectar más y dar más falsas alarmas. El punto azul es tu umbral actual y el círculo rojo es la regla simple "hoy > 25". Si el punto azul queda arriba o a la izquierda del círculo rojo, el modelo supera a esa regla.
+Abajo salen el AUC, la tasa de positivos y el Brier, que mide qué tan buenas son las probabilidades.
+
+4. Estaciones
+
+Es un mapa hecho con las coordenadas de estaciones.csv, sin mapa base.
+El tamaño del círculo es el PM2.5 medio del día siguiente. El borde rojo marca las estaciones de tráfico y las grises no entran al modelo.
+Al pasar el cursor por encima salen los días sobre 25 y el MAE de cada estación.
+
+5. Análisis
+
+Es un resumen de lo que hice, los hallazgos principales y lo que falta.
+
+Cosas a tener en cuenta
+
+Las líneas por estación solo cubren mayo–julio, que es la temporada baja, así que se ven mejor de lo que serían en febrero–abril.
+Los valores de las series se redondean a enteros para que la página pese poco. Las métricas sí están calculadas con los decimales completos.
+El umbral del deslizador se mueve en pasos de 0,05 porque las probabilidades están agrupadas en 20 intervalos.
