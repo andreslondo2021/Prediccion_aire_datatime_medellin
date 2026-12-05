@@ -1,7 +1,7 @@
 # Prediccion_Aire_DataTank_Medellin
 Trabajo Grupal en el dataTank, Calidad del aire
 Encargo: Aire
-Equipo: @andrelondo2021 (Capitán del repo) · @simonr16 (Domador de la IA) · @edwinduque11 (Analista) · @JuanjoAlvarez29 (Anfitrión) @valentinabetancurrios-pixel (analista)
+Equipo: @andrelondo2021 (Capitán del repo) · @simonr16 (Domador de la IA) · @edwinduque11 (Analista) · @JuanjoAlvarez29 (Anfitrión) @valentinabetancurrios-pixel (analista) @yuliethm1324-svg (Anfitriona) 
 Taller: Data Tank · EstudIA · Universidad EAFIT · 5 de diciembre de 2026
  La pregunta
 
