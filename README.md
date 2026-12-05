@@ -1,2 +1,2 @@
-# Prediccion_aire_datatime_medellin
+# Prediccion_Aire_DataTank_Medellin
 Trabajo Grupal en el dataTank, Calidad del aire
